@@ -1,0 +1,470 @@
+[
+  {
+    "Variable": "AGE",
+    "Description": "American age",
+    "Type": "Continuos",
+    "Answer": "Years old"
+  },
+  {
+    "Variable": "HE_ALT",
+    "Description": "ALT(SGPT)",
+    "Type": "Continuos",
+    "Answer": "□□□ IU/L"
+  },
+  {
+    "Variable": "HE_WC",
+    "Description": "waist circumference",
+    "Type": "Continuos",
+    "Answer": "□□□.□ cm"
+  },
+  {
+    "Variable": "EDU",
+    "Description": "Education level reclassification code",
+    "Type": "Categorical",
+    "Answer": "1. Elementary school graduate or less\n2. Middle school graduate\n 3. High school graduate\n4. College graduate or higher"
+  },
+  {
+    "Variable": "HE_DM_HBA1C",
+    "Description": "Prevalence of diabetes (including glycated hemoglobin)",
+    "Type": "Categorical",
+    "Answer": "1. Normal\n 2. Pre-diabetes\n3. Diabetes"
+  },
+  {
+    "Variable": "DI2_DG",
+    "Description": "Physician-Diagnosed Dyslipidemia",
+    "Type": "Categorical",
+    "Answer": "0. None\n1. Yes\n8. Not eligible (children, adolescents)\n9. Don't know, no response"
+  },
+  {
+    "Variable": "BD1_11",
+    "Description": "the frequency of drinking for a year",
+    "Type": "Categorical",
+    "Answer": "1. I have not drank at all in the past year\n2. Less than once a month\n3. About once a month\n4. 2-4 times a month\n5. About 2-3 times a week\n6. More than 4 times a week\n8. Not applicable (Questions 1-①⑧)\n9. Don't know, no response"
+  },
+  {
+    "Variable": "HE_HPFH3",
+    "Description": "Whether or not a doctor is diagnosed with high blood pressure (siblings)",
+    "Type": "Categorical",
+    "Answer": "0. No1.  Example 8.  Not applicable9.  Don't know/No response"
+  },
+  {
+    "Variable": "HE_BUN",
+    "Description": "blood urea nitrogen",
+    "Type": "Continuos",
+    "Answer": "Blood urea nitrogen                                                                    ◻◻  mg/dL"
+  },
+  {
+    "Variable": "MARRI_1",
+    "Description": "Marriage status",
+    "Type": "Categorical",
+    "Answer": "1. Married\n2. Single\n9. Don't know, no response"
+  },
+  {
+    "Variable": "EC_PEDU_1",
+    "Description": "Childhood Environment: Fathers Education Level",
+    "Type": "Categorical",
+    "Answer": "1. No education\n2. Seodang/Chinese studies\n3. Elementary school graduate or lower\n4. Middle school graduate or lower\n5. High school graduate or lower\n6. 2-year/3-year college graduate or lower\n7. 4-year college graduate or lower\n8. Graduate school completion or higher\n88. Not applicable (under 19, over 65)\n99. Don't know, no response"
+  },
+  {
+    "Variable": "HE_GLU",
+    "Description": "fasting blood sugar",
+    "Type": "Continuos",
+    "Answer": "□□□ mg/dL"
+  },
+  {
+    "Variable": "LK_LB_CO",
+    "Description": "Recognition of nutritional labeling",
+    "Type": "Categorical",
+    "Answer": "1. Yes, nutrition education in the last 1 year 2.  No, and whether or not you have experience in counseling 3.  Non-applicable (less than super(9))9.  Don't know/No response"
+  },
+  {
+    "Variable": "BP17_DG",
+    "Description": "A doctors diagnosis of obstructive sleep apnea",
+    "Type": "Categorical",
+    "Answer": "1. Yes\n8. Not applicable (under 40 years old)\n9. ​​Don't know, no response"
+  },
+  {
+    "Variable": "BD2_32",
+    "Description": "the frequency of womens binge drinking",
+    "Type": "Categorical",
+    "Answer": "1. Not at all\n2. Less than once a month\n3. About once a month\n4. About once a week\n5. Almost every day\n8. Not applicable (Question 2-1-①⑧, male, child, adolescent)\n9. Don't know, no response"
+  },
+  {
+    "Variable": "HE_HCHOL",
+    "Description": "prevalence of hypercholesterolemia",
+    "Type": "Categorical",
+    "Answer": "Prevalence of hypercholesterolemia 0.  None1.  In"
+  },
+  {
+    "Variable": "HE_HBA1C",
+    "Description": "glycated hemoglobin",
+    "Type": "Continuos",
+    "Answer": "Glycated hemoglobin ◻◻.◻ %"
+  },
+  {
+    "Variable": "NPINS",
+    "Description": "Whether to subscribe to private health insurance",
+    "Type": "Categorical",
+    "Answer": "1. Yes\n2. No\n9. Don't know, no response"
+  },
+  {
+    "Variable": "HE_TG",
+    "Description": "neutral fat",
+    "Type": "Continuos",
+    "Answer": "□□□□ mg/dL"
+  },
+  {
+    "Variable": "HO_INCM",
+    "Description": "Income Quaternary (household)",
+    "Type": "Categorical",
+    "Answer": "1. Lower\n2. Lower middle\n※Refer to the standard amount for quartile division3. Upper middle\n4. Upper"
+  },
+  {
+    "Variable": "L_BR_FQ",
+    "Description": "the frequency of breakfast in a week in the past year",
+    "Type": "Categorical",
+    "Answer": "1. 5~7 times a week 2.  3~4 times a week 3.  1~2 times a week 4.  I rarely do it (0 times a week)9.  Don't know/No response"
+  },
+  {
+    "Variable": "HE_UCREA",
+    "Description": "heavy creatinine",
+    "Type": "Continuos",
+    "Answer": "◻◻◻.◻  mg/dL"
+  },
+  {
+    "Variable": "HE_HDL_ST2",
+    "Description": "HDL-cholesterol",
+    "Type": "Continuos",
+    "Answer": "HDL-cholesterol ◻◻◻ mg/dL"
+  },
+  {
+    "Variable": "HE_HPFH2",
+    "Description": "High blood pressure physician diagnosis (Mo)",
+    "Type": "Categorical",
+    "Answer": "0. No1.  Example 9.  Don't know/No response"
+  },
+  {
+    "Variable": "CFAM",
+    "Description": "Number of household members",
+    "Type": "Categorical",
+    "Answer": "1. 1 person\n2. 2 people\n3. 3 people\n4. 4 people\n5. 5 people\n6. 6 or more\n9. Don't know, no response"
+  },
+  {
+    "Variable": "DE1_DG",
+    "Description": "Diabetes doctor diagnosis",
+    "Type": "Categorical",
+    "Answer": "0. None\n1. Yes\n8. Not applicable (children, adolescents)\n9. Don't know, no response"
+  },
+  {
+    "Variable": "LK_LB_IT",
+    "Description": "Nutrient of interest in nutrition labeling",
+    "Type": "Categorical",
+    "Answer": "1. Example 2.  No8.  Not applicable (if it is less than super(9)grade or if the nutritional label is not \"yes\")9. Don't know/No response"
+  },
+  {
+    "Variable": "L_OUT_FQ",
+    "Description": "the number of dinners out",
+    "Type": "Categorical",
+    "Answer": "1. Family 2.  Outside the family8.  Non-applicable (if accompanying status is \"no\"/\"not applicable\")9.  Don't know/No response"
+  },
+  {
+    "Variable": "HE_CREA",
+    "Description": "blood creatinine",
+    "Type": "Continuos",
+    "Answer": "□.□□ mg/dL"
+  },
+  {
+    "Variable": "O_ORTHO",
+    "Description": "Experience in orthodontic treatment",
+    "Type": "Categorical",
+    "Answer": "0. No1.  Example 9.  Unresponsive"
+  },
+  {
+    "Variable": "D_1_1",
+    "Description": "Subjective health awareness",
+    "Type": "Categorical",
+    "Answer": "1. Very good\n2. Good\n3. Normal\n4. Bad\n5. Very bad\n9. Don't know, no response"
+  },
+  {
+    "Variable": "WT_ITVEX",
+    "Description": "Weight of health surveys and examination surveys",
+    "Type": "Continuos",
+    "Answer": ""
+  },
+  {
+    "Variable": "OCCP",
+    "Description": "Job reclassification and unemployment/non-economically active population status code",
+    "Type": "Categorical",
+    "Answer": "1. Managers, professionals and related workers\n2. Office workers\n3. Service and sales workers\n※Excluding military personnel5. Skilled workers, equipment and machine operators and assemblers\n4. Skilled agricultural, forestry and fisheries workers\n6. Simple laborers\n7. Unemployed (housewives, students, etc.)"
+  },
+  {
+    "Variable": "HE_AST",
+    "Description": "AST(SGOT)",
+    "Type": "Continuos",
+    "Answer": "□□□ IU/L"
+  },
+  {
+    "Variable": "HE_HPFH1",
+    "Description": "Whether or not a doctor is diagnosed with high blood pressure (affiliated)",
+    "Type": "Categorical",
+    "Answer": "0. No1.  Example 9.  Don't know/No response"
+  },
+  {
+    "Variable": "BM8",
+    "Description": "a speaking question",
+    "Type": "Categorical",
+    "Answer": "1. Very uncomfortable2.  Discomfort 3.  Just so4.  Not uncomfortable5.  Not uncomfortable at all8.  Not applicable (under 19 years old)9.  Don't know"
+  },
+  {
+    "Variable": "N_FAT",
+    "Description": "Fat intake (g)",
+    "Type": "Continuos",
+    "Answer": "Daily fat intake (g)"
+  },
+  {
+    "Variable": "BD2_1",
+    "Description": "the amount of alcohol one drinks at a time",
+    "Type": "Categorical",
+    "Answer": "1. 1-2 glasses\n2. 3-4 glasses\n3. 5-6 glasses\n4. 7-9 glasses\n5. 10 glasses or more\n8. Not applicable (Question 2-1-①⑧)\n9. Don't know, no response"
+  },
+  {
+    "Variable": "GENERTN",
+    "Description": "Furniture household composition code",
+    "Type": "Categorical",
+    "Answer": "1. 1st generation household - single-person household\n2. 1st generation household - couple\n3. 1st generation household - other\n4. 2nd generation household - couple + unmarried children\n5. 2nd generation household - single parent + unmarried children\n6. 2nd generation household - other\n7. 3rd generation or more household\n9. Don't know, no response"
+  },
+  {
+    "Variable": "L_BR",
+    "Description": "Whether to skip breakfast one day before the food intake survey",
+    "Type": "Categorical",
+    "Answer": "1. Example 0.  No"
+  },
+  {
+    "Variable": "EC_LGW_5",
+    "Description": "Longest Job: Job Status Details",
+    "Type": "Categorical",
+    "Answer": "1. Permanent\n2. Temporary\n3. Daily\n8. Not applicable (Question 6-②③⑧)\n9. Don't know, no response"
+  },
+  {
+    "Variable": "HE_UALB",
+    "Description": "You know Im a baby",
+    "Type": "Continuos",
+    "Answer": "□□□□.□ ㎍/㎖□□□□.□ ㎍/㎖"
+  },
+  {
+    "Variable": "BM7",
+    "Description": "a chewing question",
+    "Type": "Categorical",
+    "Answer": "1. Very uncomfortable2.  Discomfort 3.  Just so4.  Not uncomfortable5.  Not uncomfortable at all8.  Not applicable (under 19 years old)9.  Don't know"
+  },
+  {
+    "Variable": "HE_UACID",
+    "Description": "uric acid",
+    "Type": "Continuos",
+    "Answer": "Uric acid ◻◻.◻ mg/dL"
+  },
+  {
+    "Variable": "DJ8_AG",
+    "Description": "Time of diagnosis of allergic rhinitis",
+    "Type": "Continuos",
+    "Answer": "1. Yes"
+  },
+  {
+    "Variable": "BD2",
+    "Description": "the age at which one starts drinking",
+    "Type": "Continuos",
+    "Answer": "□□ years old\n0~79. 0~79 years old\n80. 80 years old or older\n888. Not applicable (Question 1-①⑧)\n999. Don't know, no response"
+  },
+  {
+    "Variable": "HE_WT",
+    "Description": "Weight",
+    "Type": "Continuos",
+    "Answer": "Weight ◻◻◻.◻ kg"
+  },
+  {
+    "Variable": "BM1_2",
+    "Description": "When to brush your teeth: After breakfast",
+    "Type": "Categorical",
+    "Answer": "0. No1.  Example 8.  Non-brushing (not brushed)9.  Don't know"
+  },
+  {
+    "Variable": "BE3_86",
+    "Description": "Medium-intensity physical activity days: leisure",
+    "Type": "Categorical",
+    "Answer": "□ 8.  Non-applicable (Question 3-4-(C)(8))9.  Don't know, no response"
+  },
+  {
+    "Variable": "HE_HTG",
+    "Description": "prevalence of hypertriglyceridemia",
+    "Type": "Categorical",
+    "Answer": "Prevalence of hypertriglyceridemia 0.  None1.  In"
+  },
+  {
+    "Variable": "BP1",
+    "Description": "the usual level of stress perception",
+    "Type": "Categorical",
+    "Answer": "1. I feel it very much\n2. I feel it a lot\n3. I feel it a little\n4. I hardly feel it\n8. Not applicable (child)\n9. ​​Don't know, no response"
+  },
+  {
+    "Variable": "HE_WBC",
+    "Description": "white blood cell count",
+    "Type": "Continuos",
+    "Answer": "□□.□□ Thous/uL"
+  },
+  {
+    "Variable": "PA_AEROBIC",
+    "Description": "Aerobic Physical Activity Practice Rate",
+    "Type": "Categorical",
+    "Answer": "0. Do not perform 2 hours and 30 minutes or more of moderate-intensity physical activity per week, or 1 hour and 15 minutes or more of vigorous-intensity physical activity per week, or a mix of moderate and vigorous-intensity physical activity (1 minute of vigorous intensity equals 2 minutes of moderate intensity) for the equivalent time of each activity. 1. Do not perform 2 hours and 30 minutes or more of moderate-intensity physical activity per week, or 1 hour and 15 minutes or more of vigorous-intensity physical activity per week, or a mix of moderate and vigorous-intensity physical activity (1 minute of vigorous intensity equals 2 minutes of moderate intensity) for the equivalent time of each activity."
+  },
+  {
+    "Variable": "BO1",
+    "Description": "Subjective body type recognition",
+    "Type": "Categorical",
+    "Answer": "1. Very thin\n2. Slightly thin\n3. Average\n4. Slightly obese\n5. Very obese\n8. Not applicable (under 6 years old)\n9. ​​Don't know, no response\n"
+  },
+  {
+    "Variable": "LIVE_T",
+    "Description": "housing type",
+    "Type": "Categorical",
+    "Answer": "1. Single-family home\n2. Apartment\n3. Townhouse/Multi-family home\n4. Other\n9. Don't know, no response\n"
+  },
+  {
+    "Variable": "BE3_76",
+    "Description": "High-intensity physical activity days: leisure",
+    "Type": "Categorical",
+    "Answer": "□ 8.  Not applicable (Question 3-1-(C)(8))9.  Don't know, no response"
+  },
+  {
+    "Variable": "HE_FH",
+    "Description": "Family history of chronic disease doctor diagnosis",
+    "Type": "Categorical",
+    "Answer": "0. No1.  Example 9.  Don't know"
+  },
+  {
+    "Variable": "EC_LGW_2",
+    "Description": "Longest job: Occupational classification code + unemployment/unemployment status",
+    "Type": "Categorical",
+    "Answer": "1. Managers\n2. Professionals and related workers\n3. Office workers\n4. Service workers\n5. Sales workers\n5\nN(2)\nEC_lgw_2\nLongest job: Standard Occupational Classification\nMajor classification code + Unemployment/Inactive status\n*Occupational classification: 7th revision\n6. Skilled agricultural, forestry and fishery workers\n7. Skilled workers and related skilled workers\n8. Equipment, machine operation and assembly workers\n9. Simple labor workers\n10. Military personnel\n88. Not applicable (under 19 years old, unemployed/inactive)\n99. Don't know, no response"
+  },
+  {
+    "Variable": "SEX",
+    "Description": "Gender",
+    "Type": "Categorical",
+    "Answer": "1.Male 2.Female"
+  },
+  {
+    "Variable": "BE3_32",
+    "Description": "Walking duration (hours)",
+    "Type": "Categorical",
+    "Answer": "□□ hour walking duration (hours) 88.  Not applicable (Question 5-(1))99.  Don't know"
+  },
+  {
+    "Variable": "N_CHOL",
+    "Description": "cholesterol intake (mg)",
+    "Type": "Continuos",
+    "Answer": "Daily cholesterol intake (mg)"
+  },
+  {
+    "Variable": "BD1",
+    "Description": "a lifetime experience of drinking",
+    "Type": "Categorical",
+    "Answer": "1. Never drank alcohol\n2. Yes\n8. Not applicable (children)\n9. Don't know, no response\""
+  },
+  {
+    "Variable": "HE_UGLU",
+    "Description": "a big party",
+    "Type": "Categorical",
+    "Answer": "0. Negative (-)\n1. Trace (±)\n2. Positive (+)\n3. Positive (++)\n4. Positive (+++)\n5. Positive (++++)"
+  },
+  {
+    "Variable": "N_PUFA",
+    "Description": "Polyunsaturated fatty acid intake (g)",
+    "Type": "Continuos",
+    "Answer": "Daily polyunsaturated fatty acid intake (g)"
+  },
+  {
+    "Variable": "FAM_RELA",
+    "Description": "Relationship with the head of the household",
+    "Type": "Categorical",
+    "Answer": "1. I\n2. Spouse\n3. Children\n4. Child spouse\n5. Grandchildren\n6. Parents\n7. Grandparents\n8. Siblings\n9. Other relatives\n10. Non-blood related\n99. Don’t know, no response."
+  },
+  {
+    "Variable": "BS6_2",
+    "Description": "Smoking period (monthly conversion) of past smokers general cigarettes (combustion)",
+    "Type": "Continuos",
+    "Answer": "□□□□ months\n8888. Not applicable (Question 3-①Ⓒ⑧)\n9999. Don’t know, no response."
+  },
+  {
+    "Variable": "N_SUGAR",
+    "Description": "Sugar intake (g)",
+    "Type": "Continuos",
+    "Answer": "Daily intake (g)"
+  },
+  {
+    "Variable": "DL1_AG",
+    "Description": "When to diagnose atopic dermatitis",
+    "Type": "Continuos",
+    "Answer": "□□□ Ages 0~79. Ages 0~79\n80. Over 80 years old\n888. Not eligible (children, adolescents, not diagnosed by a doctor)\n999. Don’t know, no response."
+  },
+  {
+    "Variable": "HE_CHOL",
+    "Description": "Total cholesterol",
+    "Type": "Continuos",
+    "Answer": "Total cholesterol ◻◻◻ mg/dL"
+  },
+  {
+    "Variable": "HE_RPLS",
+    "Description": "Pulse regularity",
+    "Type": "Categorical",
+    "Answer": "Pulse regularity 1.  Regular2.  Irregular"
+  },
+  {
+    "Variable": "N_B2",
+    "Description": "Riboflavin intake (mg)",
+    "Type": "Continuos",
+    "Answer": "Daily riboflavin intake (mg)"
+  },
+  {
+    "Variable": "HE_UKET",
+    "Description": "YOKETON",
+    "Type": "Categorical",
+    "Answer": "0. Negative(-)\n1. Trace(±)\n2. Positive(+)\n3. Positive(++)\n4. Positive(+++)\n5. Positive(++++)"
+  },
+  {
+    "Variable": "LF_SAFE",
+    "Description": "the dietary situation of the past year",
+    "Type": "Categorical",
+    "Answer": "1. I was able to eat a sufficient amount and variety of food.\n2. I was able to eat a sufficient amount of food, but I could not eat a variety of foods.\n3. It was financially difficult and sometimes there wasn't enough food.\n4. Due to financial difficulties, there was often a lack of food.\n9. “Don’t know/No response"
+  },
+  {
+    "Variable": "N_RETIN",
+    "Description": "Retinol intake (μg)",
+    "Type": "Continuos",
+    "Answer": "Daily retinol intake (μg)"
+  },
+  {
+    "Variable": "BS12_2",
+    "Description": "Current use of liquid e-cigarettes",
+    "Type": "Categorical",
+    "Answer": "1. Yes\n2. No\n8. Not applicable (Question 5-Ⓒ⑧)\n9. Don't know, no response"
+  },
+  {
+    "Variable": "AINC_UNIT1",
+    "Description": "Gross household income (open type): Income unit",
+    "Type": "Categorical",
+    "Answer": "1. Year\n2. Month\n9. Don't know, no response"
+  },
+  {
+    "Variable": "GRADUAT",
+    "Description": "Education level: Graduation status",
+    "Type": "Categorical",
+    "Answer": "1. Graduation\n2. Completion\n3. Dropped out\n4. Currently enrolled/on leave\n8. Not applicable (Question 1-①② \n\n)"
+  },
+  {
+    "Variable": "OR1",
+    "Description": "whether it is you or your oral health condition",
+    "Type": "Categorical",
+    "Answer": "1. Very good2.  Good3.  Moderate 4.  Poor5.  Very poor9.  Unresponsive"
+  }
+]
